@@ -63,7 +63,6 @@ It demonstrates real-time graphics rendering, keyboard input handling, collision
 > - A bouncing ball  
 > - Background color and paddle color change effects  
 
-Example title during gameplay:  
 
 ---
 
