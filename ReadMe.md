@@ -10,7 +10,7 @@ This project was created as part of our **Computer Graphics Laboratory** course.
 | Name | Student ID |
 |------|-------------|
 | **Md. Mahfuz** | 0432310005101057 |
-| ** Md. Shahriar Hossain Srabon** | 0432310005101056 |
+| **Md. Shahriar Hossain Srabon** | 0432310005101056 |
 | **Hrithik Saha** | 0432310005101071 |
 
 ---
